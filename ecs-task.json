@@ -1,10 +1,11 @@
+
 {
   "family": "node-app-tasks",
   "networkMode": "awsvpc",
   "executionRoleArn": "arn:aws:iam::555782225960:role/ecsTaskExecutionRole",
   "containerDefinitions": [
     {
-      "name": "node-web-app",
+      "name": "Main",
       "image": "555782225960.dkr.ecr.us-east-1.amazonaws.com/node-app-repo:latest",
       "essential": true,
       "portMappings": [
